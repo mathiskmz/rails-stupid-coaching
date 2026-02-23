@@ -1,0 +1,16 @@
+<h1>Ask 🚀</h1>
+
+
+<%# <%= link_to "Welcome page", home_path %>
+<div class="container-md">
+
+<form action="answer" data-turbo="false">
+  <label for="question">Your question</label>
+  <input class="form-control form-control-lg m-1" type="text" id="question" name="question" value="<%= params[:question] %>" autocomplete="true">
+  <input type="submit" value="Ask!" class="btn btn-primary">
+</form>
+
+</div>
+
+
+<%= link_to "Back to home", root_path, class:"btn btn-secondary m-5" %>
